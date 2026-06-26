@@ -1,1 +1,1 @@
-# blog-o-yuri
+# blog-do-yuri
